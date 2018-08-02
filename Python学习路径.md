@@ -1,4 +1,4 @@
-Welcome to the EasyPython wiki!
+欢迎观看 EasyPython wiki!
 
 - 基础语法学习
 - WEB服务器搭建
